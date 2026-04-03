@@ -1,0 +1,16 @@
+{
+  "session_id": "9cbc5839-3333-4146-9d78-c33a8e6bc61d",
+  "timestamp": "2026-04-03T02:58:49.609908",
+  "recipient_name": "Priya",
+  "relationship": "Close friend",
+  "occasion": "Birthday",
+  "variant_selected": "conviction",
+  "confidence_before": null,
+  "confidence_after": 4,
+  "quality_score": 5,
+  "quality_passed": true,
+  "regeneration_count": 0,
+  "giver_feedback": "changed_direction",
+  "time_to_finalise_seconds": 133,
+  "rationale_shared": false
+}
